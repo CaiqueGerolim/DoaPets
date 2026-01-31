@@ -1,0 +1,277 @@
+/* Importa uma fonte externa do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap');
+
+/* Importa outra fonte externa com vários pesos */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    /*Asterisco faz mexer no site em geral.*/
+    margin: 0;
+    /*Margem da pagina.*/
+    padding: 0;
+    /*Parte interna na pagina.*/
+    font-family: "Raleway", sans-serif;
+    /*A fonte padrão do site*/
+    box-sizing: border-box;
+    /**/
+}
+
+html {
+    background-color: #fbfbfb;
+    /*Muda o fundo do site todo, já que foi citada a tag html para fazer edições*/
+}
+
+/*Para citar uma classe especifica, basta colocar um . antes do nome da classe*/
+.header {
+    padding: 32px;
+    /*Espaçamento interno do quadro*/
+    box-shadow: 0px 1px 10px #0000001a;
+    /*Sombra na borda de uma div*/
+    background-color: #ff8800;
+    /*Cor de fundo*/
+
+}
+
+.logomarca {
+    width: 12vw;
+
+}
+
+.titulo {
+    font-size: 48px;
+    /*Tamanho da fonte em Pixel (px)*/
+    font-weight: 700;
+    /*Força da fonte (Negrito)*/
+    line-height: 4rem;
+    color: #33303e;
+    font-family: "Mochiy Pop One", sans-serif;
+}
+
+.menu {
+    display: flex;
+    /*Muda o posicionamento do item*/
+    justify-content: space-between;
+    /*Muda o espaçamento do item*/
+    align-items: center;
+    /*Centraliza o item*/
+    width: 85%;
+    /*Largura*/
+    margin: 0 auto;
+    /*Espaçamento externo do quadro / O primeiro elemento aponta a parte de cima e de baixo do quadro, o segundo elemento aponta as laterais*/
+
+
+}
+
+.links-navegacao {
+    display: flex;
+    list-style-type: none;
+    /*Some com a bolinha do Entrar e Cadastrar*/
+
+}
+
+.links-navegacao li a {
+    padding: 0;
+    margin: 16px;
+    color: #fbfbfb;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 500;
+
+
+}
+
+li.cadastrar a {
+    padding: 8px;
+    margin: 0;
+    border-radius: 10px;
+    border: 1px solid;
+    background-color: #d1a52a;
+
+}
+
+li.cadastrar a:hover {
+    font-size: 1.4rem;
+    padding: 10px 13px;
+    transition: 0.5s;
+}
+
+.painel-principal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 85%;
+    margin: 0 auto;
+    justify-content: space-between;
+    margin-bottom: 128px;
+    margin-top: 20px;
+
+}
+
+.anuncio-pets {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+
+}
+
+.botao-principal {
+    font-size: 19px;
+    font-family: "Mochiy Pop One", sans-serif;
+    padding: 16px 32px;
+    background-color: #ff950b;
+    color: #f5f5f5;
+    border-radius: 10px;
+    border: 1px solid #f5f5f5;
+    cursor: pointer;
+    margin-left: 30vw;
+
+}
+
+.descricao {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 2rem;
+    color: #4e4b59;
+}
+
+.segunda-secao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    background-color: #ec768640;
+    height: 500px;
+}
+
+.cachorro,
+.gato,
+.hamster {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.botao-cachorro,
+.botao-gato,
+.botao-hamster {
+    font-size: 19px;
+    font-family: "Mochiy Pop One", sans-serif;
+    width: 280px;
+    padding: 15px 0;
+    background-color: #ff950d;
+    color: #f5f5f5;
+    border-radius: 10px;
+    border: 1px solid #f5f5f5;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+
+    transition: transform 0.2s, background-color 0.2s;
+    
+
+}
+
+.botao-cachorro:hover,
+.botao-gato:hover,
+.botao-hamster:hover {
+    background-color: #e68600;
+    transform: scale(1.05);
+}
+
+/* ================= TERCEIRA SEÇÃO ================= */
+
+/* Seção que contém os depoimentos */
+.terceira-secao{
+    display: flex;                 /* Ativa o Flexbox */
+    flex-direction: column;        /* Organiza os elementos em coluna */
+    justify-content: space-evenly; /* Distribui o espaço verticalmente de forma igual */
+    align-items: center;           /* Centraliza os itens horizontalmente */
+    width: 100%;                   /* Ocupa toda a largura da tela */
+    height: 400px;                 /* Altura fixa da seção */
+}
+
+/* Estilo do título h2 (Depoimentos) */
+h2{
+    font-family:'Mochiy Pop One', sans-serif; /* Fonte personalizada */
+    font-size: 2.5em;             /* Tamanho da fonte relativo ao padrão */
+}
+
+/* Container que agrupa os cards de depoimentos */
+.conteudos{
+    display: flex;                /* Coloca os depoimentos lado a lado */
+    gap: 200px;                   /* Espaço grande entre os cards */
+}
+
+/* Card individual de depoimento */
+.depoimentos{
+    display: flex;                /* Organiza imagem e texto lado a lado */
+    width: 25vw;                  /* Largura proporcional à tela */
+    height: 200px;                /* Altura fixa do card */
+    background-color: #c3c2c7;    /* Fundo cinza claro */
+    border-radius: 8px;           /* Cantos arredondados */
+}
+
+/* Área do texto dentro do card */
+.depoimento{
+    display: flex;                /* Flexbox para alinhar texto */
+    flex-direction: column;       /* Texto em coluna */
+    align-items: center;          /* Centraliza horizontalmente */
+    justify-content: center;      /* Centraliza verticalmente */
+    width: 10vw;                  /* Largura limitada do texto */
+    margin-left: 20px;            /* Espaço entre imagem e texto */
+}
+
+/* ================= RODAPÉ ================= */
+
+/* Estilo geral do rodapé */
+.rodape{
+    background-color: #ff8800;    /* Cor de fundo laranja */
+}
+
+/* Conteúdo interno do rodapé */
+.conteudo-rodape{
+    display: flex;                /* Flexbox */
+    justify-content: space-between; /* Espaça os blocos */
+    align-items: center;          /* Centraliza verticalmente */
+    width: 85%;                   /* Largura do conteúdo */
+    margin: 0 auto;               /* Centraliza o rodapé na página */
+    padding: 12px;                /* Espaçamento interno */
+    font-weight: 500;             /* Peso médio da fonte */
+}
+
+/* Lista de informações do rodapé */
+.lista ul{
+    font-family:'Mochiy Pop One', sans-serif; /* Fonte personalizada */
+    font-size: 1.2em;             /* Tamanho da fonte */
+}
+
+/* Área das redes sociais */
+.redes-sociais{
+    display: flex;                /* Flexbox */
+    flex-direction: column;       /* Organiza em coluna */
+    align-items: center;          /* Centraliza horizontalmente */
+    gap: 0 8px;                   /* (Linha inválida, sobrescrita abaixo) */
+    font-size: 20px;              /* Tamanho do texto */
+    font-weight: 500;             /* Peso médio */
+    color: #f5f5f5 !important;    /* Força a cor branca */
+    gap: 10px;                    /* Espaçamento entre elementos */
+}
+
+/* Texto de direitos autorais */
+.copyright{
+    padding-bottom: 16px;         /* Espaço abaixo do texto */
+    text-align: center;           /* Centraliza o texto */
+    color: #f5f5f5;               /* Cor branca */
+}
+
+#menu-check {
+    display: none;
+}
